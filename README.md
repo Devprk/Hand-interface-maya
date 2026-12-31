@@ -149,7 +149,7 @@ npm run preview
 
 - GitHub: [Devprk](https://github.com/Devprk)
 - LinkedIn: [Prashant Kumar](https://www.linkedin.com/in/prashant-kumar-97873624a/)
-- live : (https://maya-hand-interface.onrender.com)
+- live : https://maya-hand-interface.onrender.com
 
 ## Notes
 

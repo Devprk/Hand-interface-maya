@@ -8,6 +8,10 @@ There is no application backend or database in the supplied source. Rendering, g
 
 ## 2. High-Level Architecture
 
+The diagram below summarizes the main browser, React, hand-tracking, Three.js rendering, and HUD layers.
+
+![M.A.Y.A system architecture](docs/images/system-architecture.png)
+
 ```text
 Browser
   |
@@ -94,6 +98,10 @@ Main responsibilities:
 - Declares React, Three.js, and MediaPipe Tasks Vision dependencies.
 
 ## 5. Hand Tracking and Gesture Flow
+
+The following visual shows the webcam-to-landmark pipeline and the three gesture-control branches.
+
+![Gesture processing flow](docs/images/gesture-processing-flow.png)
 
 ```text
 Webcam stream
